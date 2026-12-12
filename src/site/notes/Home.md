@@ -31,8 +31,6 @@ Buy the truth, and don’t sell it.
 
 | Latest Drops                                                                                                                                                                                                                           |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [[Gate of Correction/The Names God, Lucifer, and Satan\|The Names God, Lucifer, and Satan]]                                                                                                                                         |
-| [[Gate of Wisdom/Beings/Divine Council/Yah\|Yah]]                                                                                                                                                                                   |
 | [[Gate of Foundation/The Seventh Day Rest/The Seventh Day Rest Old Testament Survey Findings\|The Seventh Day Rest Old Testament Survey Findings]]                                                                                  |
 | [[Gate of Foundation/The Seventh Day Rest/35 The Seventh Day Rest Disrupts Dishonest Dealings (30 Amos 8)\|35 The Seventh Day Rest Disrupts Dishonest Dealings (30 Amos 8)]]                                                        |
 | [[Gate of Foundation/Mark of the Beast/05 The Mark Isn't Taken by Those with the Testimony of Jesus and the Word of God (66 Rev-20)\|05 The Mark Isn't Taken by Those with the Testimony of Jesus and the Word of God (66 Rev-20)]] |
