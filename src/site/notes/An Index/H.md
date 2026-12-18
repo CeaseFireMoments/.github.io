@@ -9,6 +9,7 @@
 - [[Gate of Wisdom/Offering/Heave Offering\|Heave Offering]]
 - [[Gate of Wisdom/Dwelling Places/Realm of Yah/Heaven\|Heaven]]
 - [[Gate of Wisdom/Beings/Human Beings/Hebrew\|Hebrew]]
+- [[Gate of Wisdom/H/Here I am\|Here I am]]
 - [[Gate of Discernment/Hierarchical Relationships Addressed by God or Jesus\|Hierarchical Relationships Addressed by God or Jesus]]
 - [[Gate of Wisdom/H/Highlight Legend\|Highlight Legend]]
 - [[Gate of Wisdom/H/Holy\|Holy]]

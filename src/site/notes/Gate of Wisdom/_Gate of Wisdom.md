@@ -158,6 +158,7 @@ These cut through the illusion, denial, and confusion entirely. They reveal real
 | [[Gate of Wisdom/Offering/Heave Offering\|Heave Offering]]                                                     |
 | [[Gate of Wisdom/Dwelling Places/Realm of Yah/Heaven\|Heaven]]                                                 |
 | [[Gate of Wisdom/Beings/Human Beings/Hebrew\|Hebrew]]                                                          |
+| [[Gate of Wisdom/H/Here I am\|Here I am]]                                                                      |
 | [[Gate of Wisdom/H/Holy\|Holy]]                                                                                |
 | [[Gate of Wisdom/Appointed Time/Holy Convocation\|Holy Convocation]]                                           |
 | [[Gate of Wisdom/Ruach/Holy Spirit\|Holy Spirit]]                                                              |

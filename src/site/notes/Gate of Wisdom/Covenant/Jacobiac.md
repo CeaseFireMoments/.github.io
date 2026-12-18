@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/gate-of-wisdom/covenant/jacobiac/","tags":["#GateWisdom","Covenant","J"],"dg-note-properties":{"tags":["#GateWisdom","Covenant","J"]}}
+{"dg-publish":true,"permalink":"/gate-of-wisdom/covenant/jacobiac/","tags":["#GateWisdom","J","#Covenant"],"dg-note-properties":{"tags":["#GateWisdom","J","#Covenant"]}}
 ---
 
 # Define
@@ -10,7 +10,7 @@
 
 ## Yah-God's Promises to Jacob:
 - **Land**: God vows to give Jacob and his descendants the land of Canaan (modern-day Israel/Palestine) as an everlasting inheritance (Genesis 28:13; 35:12).
-- **Descendants**: Jacob's offspring will become a great nation, as numerous as the dust of the earth, spreading in all directions (Genesis 28:14; 35:11).
+- **Descendants**: Jacob's offspring will become a great nation, as numerous as the dust of the earth, spreading in all directions (Genesis 28:14; 35:11, 46:3).
 - **Blessing to Nations**: Through Jacob's line, all families of the earth will be blessed (Genesis 28:14), echoing the global redemptive promise from Abraham (Genesis 12:3).
 - **Divine Presence and Protection**: God pledges to be with Jacob wherever he goes, guarding him and ensuring his return to the promised land (Genesis 28:15; 31:3).
 
@@ -101,3 +101,36 @@
 >- They were protected where ever they went. They were returned to the land. #01Gen/Genesis35 
 
 </div></div>
+
+
+
+<div class="transclusion internal-embed is-loaded"><a class="markdown-embed-link" href="/the-scrolls/1-torah-law-of-moses/01-genesis/gen-46/#v3" aria-label="Open link"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon lucide-link"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a><div class="markdown-embed">
+
+
+
+###### v3 
+- #who =={yhwh-yeshua}He== =={jesus-yah-said}said==, 
+	- #who "=={yhwh-yeshua}I am God==, 
+		- #who the God of your =={isaac}father== //[[Gate of Wisdom/Beings/Human Beings/Isaac\|Isaac]]//. 
+		- #what Don't be afraid to go 
+			- #where =={where}down into [[Gate of Wisdom/Dwelling Places/Realm of Humans/Egypt\|Egypt]]==, 
+			- #reason for #where there 
+				- #who =={yhwh-yeshua}I== will make of you a great nation. #Covenant [[Gate of Wisdom/Covenant/Jacobiac\|Jacobiac]]
+
+
+</div></div>
+
+
+<div class="transclusion internal-embed is-loaded"><a class="markdown-embed-link" href="/the-scrolls/1-torah-law-of-moses/01-genesis/gen-46/#v4" aria-label="Open link"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon lucide-link"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a><div class="markdown-embed">
+
+
+
+###### v4 
+- 
+				- I will go down with you into Egypt.
+				- I will also surely bring you up again.
+				- Joseph's hand will close your eyes." 
+
+
+</div></div>
+

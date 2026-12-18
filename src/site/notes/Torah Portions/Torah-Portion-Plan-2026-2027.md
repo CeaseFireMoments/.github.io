@@ -114,12 +114,12 @@ Full readings: Torah Genesis 41:1–44:17 | Haftarah 1 Kings 7:40–50 | Gospel 
 *Shabbat: Dec 19*
 Full readings: Torah Genesis 44:18–47:27 | Haftarah Ezekiel 37:15–28 | Gospel Colossians 1:15–20
 
-- [ ] **Day 1 · Sun Dec 13** — Torah: Genesis 44:18–30 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-44#v18\|Gen-44#v18]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+44:18-30&version=WEB;NET;OJB)
-- [ ] **Day 2 · Mon Dec 14** — Torah: Genesis 44:31–45:7 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-44#v31\|Gen-44#v31]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+44:31-45:7&version=WEB;NET;OJB)
-- [ ] **Day 3 · Tue Dec 15** — Torah: Genesis 45:8–18 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-45#v8\|Gen-45#v8]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+45:8-18&version=WEB;NET;OJB)
-- [ ] **Day 4 · Wed Dec 16** — Torah: Genesis 45:19–27 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-45#v19\|Gen-45#v19]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+45:19-27&version=WEB;NET;OJB)
-- [ ] **Day 5 · Thu Dec 17** — Torah: Genesis 45:28–46:27 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-45#v28\|Gen-45#v28]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+45:28-46:27&version=WEB;NET;OJB)
-- [ ] **Day 6 · Fri Dec 18** — Torah: Genesis 46:28–47:10 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-46#v28\|Gen-46#v28]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+46:28-47:10&version=WEB;NET;OJB)
+- [x] **Day 1 · Sun Dec 13** — Torah: Genesis 44:18–30 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-44#v18\|Gen-44#v18]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+44:18-30&version=WEB;NET;OJB)
+- [x] **Day 2 · Mon Dec 14** — Torah: Genesis 44:31–45:7 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-44#v31\|Gen-44#v31]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+44:31-45:7&version=WEB;NET;OJB)
+- [x] **Day 3 · Tue Dec 15** — Torah: Genesis 45:8–18 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-45#v8\|Gen-45#v8]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+45:8-18&version=WEB;NET;OJB)
+- [x] **Day 4 · Wed Dec 16** — Torah: Genesis 45:19–27 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-45#v19\|Gen-45#v19]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+45:19-27&version=WEB;NET;OJB)
+- [x] **Day 5 · Thu Dec 17** — Torah: Genesis 45:28–46:27 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-45#v28\|Gen-45#v28]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+45:28-46:27&version=WEB;NET;OJB)
+- [x] **Day 6 · Fri Dec 18** — Torah: Genesis 46:28–47:10 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-46#v28\|Gen-46#v28]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+46:28-47:10&version=WEB;NET;OJB)
 - [ ] **Day 6 · Fri Dec 18** — Haftarah: Ezekiel 37:15–28 — [[_The Scrolls/2. Neviim (Prophets)/26 - Ezekiel/Ezek-37#v15\|Ezek-37#v15]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Ezekiel+37:15-28&version=WEB;NET;OJB)
 - [ ] **Day 7 · Sat Dec 19** — Torah: Genesis 47:11–27 — [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-47#v11\|Gen-47#v11]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Genesis+47:11-27&version=WEB;NET;OJB)
 - [ ] **Day 7 · Sat Dec 19** — Gospel: Colossians 1:15–20 — [[_The Scrolls/4. The Gospels and The Apostles/51 - Colossians/Col-01#v15\|Col-01#v15]] | [BibleGateway](https://www.biblegateway.com/passage/?search=Colossians+1:15-20&version=WEB;NET;OJB)
