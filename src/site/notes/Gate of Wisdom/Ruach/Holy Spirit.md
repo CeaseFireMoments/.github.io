@@ -17,6 +17,6 @@
 
 | file.inlinks                                                                                                                                                            |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| <ul><li>[[Gate of Foundation/Acts 2 Connections Scripture Survey.md\\|Acts 2 Connections Scripture Survey]]</li><li>[[Gate of Wisdom/Ruach/Ruach.md\\|Ruach]]</li></ul> |
+| <ul><li>[[Gate of Wisdom/Ruach/Ruach.md\\|Ruach]]</li><li>[[Gate of Foundation/Acts 2 Connections Scripture Survey.md\\|Acts 2 Connections Scripture Survey]]</li></ul> |
 
 { .block-language-dataview}
