@@ -38,7 +38,7 @@
 [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-27\|← Genesis 27]] | [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Genesis\|Genesis]] | [[_The Scrolls/1. Torah (Law of Moses)/01 - Genesis/Gen-29\|Genesis 29 →]]
 ***
 
-
+###### v1 
 - #who <mark style="background: #E0CC4BA6;">Isaac</mark> called 
 	- #who<mark style="background: #B2A23AA6;">Jacob</mark>, 
 		- <mark style="background: #04CD3EA6;">blessed</mark> <mark style="background: #B2A23AA6;">him</mark>, 
@@ -46,6 +46,8 @@
 			- "<mark style="background: #B2A23AA6;">You</mark> shall not take a wife 
 				- of the daughters 
 					- of <mark style="background: #4DA6EDA6;">Canaan</mark>. 
+###### v2
+- 
 		- Arise, 
 			- go to <mark style="background: #4DA6EDA6;">Paddan Aram</mark>, 
 			- to the <mark style="background: #4DA6EDA6;">house of Bethuel</mark> 
